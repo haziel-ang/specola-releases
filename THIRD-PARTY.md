@@ -33,6 +33,8 @@ SOFTWARE.```
 
 ## Others
 
+- Photo metadata reading and cleaning comes from [noMeta](https://github.com/haziel-ang/strip-metadata) (CC BY 4.0).
+
 - Site logos from [Simple Icons](https://simpleicons.org) (CC0). Logos are trademarks of their owners.
 - Network card maker table derived from Wireshark's `manuf` file (IEEE public registry).
 - [Maigret](https://github.com/soxoj/maigret) (MIT) is downloaded on demand, not bundled.

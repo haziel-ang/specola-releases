@@ -4,7 +4,7 @@
 
 The name comes from the Latin *specula*, the watchtower: from there you keep an eye on everything around you.
 
-Current version: **4.81**. [Changelog](CHANGELOG.md)
+Current version: **4.91**. [Changelog](CHANGELOG.md)
 
 This repository distributes the Specola executables and serves its automatic updates. The source code is not published here.
 
@@ -107,6 +107,13 @@ Opens from the Disk panel, and on NAS devices and PCs from the network map.
 - Look inside and extract zip, 7z, rar, tar, tar.gz/bz2/xz, gz, bz2 and xz; password-protected archives ask for the password.
 - Compress to zip, 7z or tar.gz. RAR can be extracted only, never created.
 
+**Photo metadata and AI hints** (JPEG, PNG, WebP)
+
+- Shows GPS position, camera, date, software, author, copyright and other embedded data, with a technical view.
+- Looks for signs of AI origin: C2PA Content Credentials, IPTC DigitalSourceType, generator names, generation settings. **Only metadata is read, not pixels**: no signal does not prove a photo is real, and metadata can be forged.
+- **Clean** one or many photos into new copies; choose what to keep, write your name and position, or clean without recompressing. The original is never modified.
+- HEIC is only partly examined and cannot be cleaned.
+
 **Safety lock for suspicious files**
 
 Windows decides how to open a file from its **name**, so Specola checks both the name and the first bytes of the content.
@@ -186,6 +193,7 @@ Specola has **no telemetry and requires no account**. Your data stays on the PC.
 | OSINT, only when you run it | The public sources queried, which receive the domain, IP or username you typed (approximate IP location, off by default, uses ipwho.is) |
 | Scanners, apps, drivers, Maigret, only when you ask | Their vendors, Windows Update or winget |
 | Remote images in an email, only if you ask | The servers in that message |
+| GPS map link, only if you click it | openstreetmap.org, which receives the coordinates of the photo |
 | DNS change | From then on your PC uses the DNS service you chose |
 
 Some local databases are **not encrypted** and are readable by anyone using the same Windows account: the device table (`rete.db`), the OSINT archive (`archivio.db`, which can contain third-party data) and the mail search index. They live in `%LOCALAPPDATA%\Specula`, can be cleared from inside the app, and may remain after uninstalling.

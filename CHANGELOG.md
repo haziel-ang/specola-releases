@@ -2,6 +2,13 @@
 
 Versions start at 0.5. A change that adds features is worth +0.1; a change that is only visual, stylistic or a rename is worth +0.01.
 
+## 4.91
+
+- **Photo metadata** in the file explorer: GPS position, camera, date, software, author, copyright, profiles and manifests, with the "Metadata and AI" button on the preview.
+- **AI hints**: Content Credentials (C2PA), IPTC labels, generator names and generation settings. Only the metadata is read, not the pixels.
+- **Cleaning**: saves a copy without metadata, also for several photos at once; choose what to keep, write author and position, or clean without recompressing. The original is not touched.
+- HEIC photos can only be partly examined and cannot be cleaned.
+
 ## 4.81
 
 - **The file explorer now acts on files**: buttons always in view and a right-click menu to open, create folders, rename, copy, move and delete. Click selects, double-click opens; check boxes, Ctrl and Shift select several files.
