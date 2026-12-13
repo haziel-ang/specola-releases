@@ -4,7 +4,7 @@
 
 The name comes from the Latin *specula*, the watchtower: from there you keep an eye on everything around you.
 
-Current version: **4.91**. [Changelog](CHANGELOG.md)
+Current version: **5.01**. [Changelog](CHANGELOG.md)
 
 This repository distributes the Specola executables and serves its automatic updates. The source code is not published here.
 
@@ -63,7 +63,8 @@ Click the IP address.
 
 - Draws this PC, the router, the Internet and every device found on the local network, with animated traffic along the links.
 - **Recognises devices**: maker from the MAC address (table built into the program), name and model from mDNS/Bonjour, SSDP/UPnP, NetBIOS and reverse DNS, type from model, services, ports and web page. Each node says how its type was worked out; a guess is marked as such.
-- **Name and categorise** any device (28 categories). Devices never confirmed are marked **NEW**.
+- **Name and categorise** any device (30 categories, each with its own icon). Devices never confirmed are marked **NEW**.
+- **Open ports and services**: the map lists the open ports it finds and what each service says about itself (for example the SSH or web server version). **Check ports** on a device tries the first 1024 ports and common ones. It never tries to log in.
 - **List view**: every device ever seen, with search, "online only", "Forget" and "Clear".
 - **Listening ports**: which program listens on which port and which connections it has; ports reachable from the network are highlighted.
 - **Tailscale**: shows the devices of your tailnet, who is online and the exit node.
@@ -87,7 +88,7 @@ Operations that change a disk ask for administrator authorisation, and formattin
 
 ## File explorer
 
-Opens from the Disk panel, and on NAS devices and PCs from the network map.
+Opens from the folder icon next to each disk on the bar, from the Disk panel, and on NAS devices and PCs from the network map.
 
 **Browse and preview**
 
@@ -189,7 +190,7 @@ Specola has **no telemetry and requires no account**. Your data stays on the PC.
 | When | What is contacted |
 | --- | --- |
 | Update check (automatic) | GitHub |
-| Network map | Devices on your own subnet; reverse names are asked to your DNS server |
+| Network map | Devices on your own subnet: discovery requests and connections to their ports to read what each service announces, on whatever network the PC is connected to; reverse names are asked to your DNS server |
 | OSINT, only when you run it | The public sources queried, which receive the domain, IP or username you typed (approximate IP location, off by default, uses ipwho.is) |
 | Scanners, apps, drivers, Maigret, only when you ask | Their vendors, Windows Update or winget |
 | Remote images in an email, only if you ask | The servers in that message |

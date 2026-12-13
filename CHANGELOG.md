@@ -2,6 +2,17 @@
 
 Versions start at 0.5. A change that adds features is worth +0.1; a change that is only visual, stylistic or a rename is worth +0.01.
 
+## 5.01
+
+- **More accurate network scanner**: on busy networks the port check is no longer silently cut short (if time runs out, it says so), and each open port shows what its service says about itself (for example the SSH or web server version).
+- **Check ports** on a device: the first 1024 ports plus common ones, never trying to log in. Only for your own network.
+- The map scan queries the services of devices on whatever network the PC is connected to, public Wi-Fi included.
+- **Icons and recognition**: new icons for projector and voice assistant; plugs, bulbs, cameras and the like are recognised from name, model and maker.
+- Open ports also appear in the network report.
+- **File explorer**: each file type has its own icon (PDF, image, archive, program, document, spreadsheet and more).
+- **Disks**: an icon next to each disk bar opens the file explorer on that disk.
+- **Fixed**: turning off "Reserve space at the top" brings the bar and its icon back to the top of the screen and restores the previous settings.
+
 ## 4.91
 
 - **Photo metadata** in the file explorer: GPS position, camera, date, software, author, copyright, profiles and manifests, with the "Metadata and AI" button on the preview.
