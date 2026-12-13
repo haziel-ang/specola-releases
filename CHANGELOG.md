@@ -1,0 +1,306 @@
+# Changelog
+
+Versions start at 0.5. A change that adds features is worth +0.1; a change that is only visual, stylistic or a rename is worth +0.01.
+
+## 4.81
+
+- **The file explorer now acts on files**: buttons always in view and a right-click menu to open, create folders, rename, copy, move and delete. Click selects, double-click opens; check boxes, Ctrl and Shift select several files.
+- **Batch rename** with preview: find and replace, text before or after, numbering, new extension.
+- **Deletion goes to the Recycle Bin**; where there is none, permanent deletion happens only after a Windows confirmation. Nothing is ever overwritten.
+- **Archives**: look inside zip, 7z, rar and tar without extracting, extract everything or only the chosen files, compress to zip, 7z or tar.gz. Protected archives ask for the password.
+- **A handle** to widen or narrow the preview.
+- **Safety lock with an eye icon**: programs, scripts, web pages, documents with macros and deceptive names (double extension, characters that reverse the text) start locked and are unlocked one at a time. Each file shows its real extension and the content read from its first bytes; a program disguised as a document is flagged. This is not an antivirus.
+- The extension stays visible even in long names, and copies and extractions keep the Windows "downloaded from the Internet" mark.
+- **Shared folders on NAS devices and PCs**: "Explore files" on the device chosen in the network map.
+- RAR extraction uses Alexander Roshal's UnRAR code, which may be used to read RAR archives but not to re-create their compression.
+
+## 4.71
+
+- **File explorer inside Specola**: opens from "Open" in the Disk panel and from the files in the space map. In this version you browse and look, without changing anything.
+- **Folder tree** with Libraries (Desktop, Documents, Downloads, Pictures, Videos) and drives.
+- **Filters by name and extension**, also in subfolders, and sorting by name, date, size or type.
+- **Built-in preview** of images, PDF, video, audio and text.
+- From there a file opens in its program or is shown in Windows Explorer.
+
+## 4.61
+
+- **Operation timeline redesigned**: a ring at the top shows "Step 3 of 5" and the elapsed time.
+- **You can see what is left**: the steps still to do appear at once, dashed.
+- **Finished steps fold into one line** and reopen with a click; warnings and errors stay in view.
+- **Every step shows how long it took**, and sub-steps sit inside their entry.
+
+## 4.60
+
+- **Long waits are shown in the middle**: a dial with the percentage, a radar, the files and GB read, the elapsed and remaining time.
+- **Disk analysis**: the dial covers the panel; "Hide and continue" moves it into the map box and frees the controls. The percentage is an estimate.
+- **Also for mail (MBOX), disk images and disk operations**; where the duration is unknown no percentage is shown.
+- **Meanwhile**: rotating trivia and comets to catch with a click, with a record score.
+- **Fixed**: during analysis the path of the folder being read stayed at the starting one.
+
+## 4.50
+
+- **The report opens inside Specola**, in place of the timeline, no longer in the browser. Laid out on A4 sheets, with the outcome highlighted, a summary in numbers and a footer with monogram, page number, date and time.
+- **Save PDF and Print** directly from the report, in short or full form.
+- **Reports for the network too** (connection, devices, reachable programs) and for the investigation graph (map of links and findings).
+- **Buttons that change with what you are doing**, with "back" to return to the timeline, graph or map.
+- **Disks and USB sticks**: actions are large, explained buttons under the map (grow, shrink, format, rename and more) instead of the three-dot menu; when an action is not possible, the button says why.
+
+## 4.40
+
+- **Icon with the bar closed**: a little smaller (32 px) and without the stray pixels around it seen the first time.
+- **Network map and Disk panel** open at full height, like the Utilities panel; the file map fills the extra space.
+- **Step timeline**: the flow along the box borders and the vertical line moves even when Windows animation effects are off; the box of the next step is no longer squashed.
+
+## 4.39
+
+- **Opening icon** of 36 px, straight on the side touching the screen edge (two sides in the corners) and round elsewhere, with the drawing better spaced from the outline.
+
+## 4.38
+
+- **Saved panels**: when you change menu in the Utilities panel the work on the right saves itself and the panel clears; "Save" and "Saved" keep the archive of each page, with date and time, to reopen or to rebuild the report from.
+- **Timeline** with an animated, raised flow on every box border and along the vertical line.
+- **OSINT graph**: profiles are solid discs with the site's logo, readable even with the whole graph on screen.
+- **Full network map**: the scroll bar no longer squashes the information line.
+- **Smaller round icon** with the bar closed (24 px).
+
+## 4.28
+
+- **Utilities tabs in groups**: the 16 pages in 5 groups (Analysis including Mail, Protection, Optimise, Maintenance, Software) on two rows that are always horizontal; the group's pages are icons, the open one a raised orange pill with its name.
+- **Restart notice** in orange: a "Requires a restart" label on entries, a line in the confirmation and a box at the end of the job when an action asks to restart the PC.
+- **Site logos** on the profiles found in the OSINT graph (107 sites, from Simple Icons, CC0), in the project's colour.
+- **Wi-Fi name** without the number Windows adds to network profiles it re-creates ("Home 3" becomes "Home").
+
+## 4.18
+
+- **Mail reader**: progress while reading an archive uses the same animated step timeline as the other tools.
+
+## 4.17
+
+- **A fuller mail reader**: search requires all words (in any order), accepts quoted phrases and `from:name` to search senders only; sort by date, "from / to" range; **Export list (CSV)** of all messages found, ready for Excel, and **Save as .eml** for a single message.
+- **Look**: avatars with initials and a colour per sender, labels and attachments coloured by type, rows that appear in sequence. With "Reduce motion" everything stays still.
+- The reader's index changes format: archives already read with 3.97 are read once more (about 2 seconds per 400 MB).
+
+## 4.07
+
+- **Safe Mode**: if Windows started in Safe Mode, the entries that depend on Defender, Windows Update, Store, Windows Installer or network time (and the whole "Install apps" tab) are disabled with a "Not in Safe Mode" label instead of failing. Without networking, Safety Scanner, AdwCleaner and DISM, which must download, are disabled too.
+
+## 3.97
+
+- **Mail reader (MBOX)**, "Mail" tab of the Utilities panel: opens an MBOX archive (Google Takeout and similar) without changing it. Pages of 200, search across subject, senders, recipients, text, attachments and labels, filter by Gmail label, attachments to read (images, PDF, text, HTML) or save, print or save as PDF.
+- Messages in an isolated frame, without scripts, with content rules and cleaned HTML; embedded images are shown, remote ones only with "Show remote images"; links ask for confirmation before opening in the browser.
+- The last archive reopens at once if the file has not changed; "Forget archive" deletes the index (the MBOX file is not touched). A 400 MB archive with 5000 messages is read in about 2 seconds.
+
+## 3.87
+
+- **Explorable OSINT graph**: a glyph per entity type and animated flow on links; click for detail and path from the target, Ctrl+click for the connections between several entities; dragging an entity moves those that depend on it; search with a result list (Ctrl+F).
+- **Dig deeper** with one click (all valid queries, in a row, with "Stop"), **Undo** (Ctrl+Z, up to 30 steps) and **Remove from graph** (Del), with "Put back".
+- **Lists**: domains, IPs or usernames pasted, typed or imported from CSV/TXT, in one job and one graph; targets can be switched off and on.
+- **Usernames as entities**: name variants, domains with the same name, profiles on sites.
+- **Findings on entities**: 21 checks on mail (SPF, DMARC, MTA-STS, DNSSEC), DNS (CAA, aliases to names that do not exist), certificate, website (HSTS, CSP, headers, declared version, security.txt) and registration. A severity-coloured badge on nodes, with clickable references (CWE, RFC, OWASP, known CVEs on NVD) and an explanation in Italian and English. New "Website" query.
+
+## 3.77
+
+- **Full-height Utilities panel**: it opens to the bottom of the screen, and the work column (right) is wider than the list.
+- **A handle between the two columns** (mouse or arrow keys; double-click restores; the width is remembered) and a **maximise/restore button**.
+
+## 3.76
+
+- **OSINT investigation graph**, Maltego style: a "Graph" button on every archived job and "Graph of all investigations". A name, address or certificate shared by two searches is a single node, with an orange border.
+- Double-click or right-click a node to run new queries on public sources. Search, type filters, three layouts.
+- Everything stays on the PC, and is deleted together with the job. Drawn with Cytoscape.js (MIT), included in the program.
+- The certificate check no longer connects to private addresses.
+
+## 3.66
+
+- **Step timeline** in the Utilities panel, for OSINT searches and all entries: a box per step, a border that turns on the current step, a lit track, a header with state and counts, and a notice if nothing arrives for 12 seconds. With "Reduce motion" everything stays still.
+
+## 3.65
+
+- **Device recognition** in the network map: maker from the MAC address (table built into the program), names and models from mDNS/Bonjour, UPnP and NetBIOS, type from services, model, ports and web page. The node says how the type was worked out.
+- **Table** button in the network panel: every device seen, with search, "online only", "Forget" and "Clear". A sleeping device gets back its name and type from last time.
+- Everything stays on the PC: no address, name or MAC goes to external services. Names you give always win.
+
+## 3.55
+
+- Network map: devices **never confirmed** are orange with "NEW"; recognise them with the pencil or "Confirm all".
+- **VPN** in the map: for Tailscale, a box with the network's devices, names and IPs, who is online and the exit node.
+- **Listening** button (ear): open ports and connections of every program, with search; orange for those reachable from the network.
+- The "Administrator active" notice is orange.
+- Status column redesigned: the version sits in a pill that, when clicked, checks for and installs the update. Automatic check every hour.
+
+## 3.45
+
+- **One style** for the bar, network map and App, Disk and Utilities panels: midnight-blue glass in the dark theme, ice blue in the light one.
+- Fixed the App, Disk and Utilities panels looking opaque with the bar at the bottom.
+
+## 3.44
+
+- Every operation shows **that it is working** and, at the end, **that it has finished**, with the **Open report** button. OSINT searches now have their report too.
+- **Archive of OSINT jobs** in a database on the PC: reread a search, rebuild its report, **resume** an interrupted one, delete one entry or all.
+- **DNS** has its own column in the main panel, larger and showing the family filter.
+- The **Wi-Fi** network name appears even when Windows does not give it (location off).
+
+## 3.34
+
+- The **DNS** entry of the main panel is a clickable pill: Google, Cloudflare, Quad9, OpenDNS, four **family-safe** DNS services, custom DNS, back to automatic and to the previous ones. It changes this PC's DNS (IPv4 and IPv6), with the Windows confirmation.
+- Network map: **name and category** for every device (pencil or double-click), 28 categories with their glyph, saved by MAC address.
+
+## 3.24
+
+- New **OSINT** tab: domain registration (RDAP and WHOIS), DNS, mail protection, owner of IP addresses, TLS certificate, website headers, subdomains from public certificates.
+- Username search with **Maigret 0.6.7**, downloaded on first use and verified.
+- Nothing starts on its own, no administrator privileges, results kept out of the client report.
+
+## 3.14
+
+- Disk panel: **create and delete partitions** on GPT disks, with protections for Windows, special partitions and those in use.
+- Disk panel: **RAW image** of a disk (offline or read-only) with SHA-256 verification and report.
+
+## 3.04
+
+- Fixed automatic update: nothing happened after the message. Earlier versions must be updated once by hand, with the installer.
+- **Full maintenance** and **PC analysis** (Diagnostics tab): the first runs the recommended entries and removal of known bloatware with a single confirmation and a restore point; the second collects health, spec sheet and drivers without changes.
+- **Find locked file**: which programs keep a file open. Closes nothing.
+- **Restart into UEFI firmware**.
+
+## 2.94
+
+- **Report** button: technical page and client summary of the operations done since the program was opened. Product keys never appear in full.
+- **Export diagnostics**: zip on the Desktop with system data, recent Windows errors and logs, with or without minidumps.
+
+## 2.84
+
+- **Programs** tab: installed desktop programs, search and uninstall of the chosen ones, each with its own uninstaller and a restore point first.
+- **Startup** tab: programs that start with Windows, to disable and re-enable as in Task Manager.
+
+## 2.64
+
+- Automatic restore point before the first change (settings, repairs, drivers, installs, app removal). It can be turned off with the check box; there is also an entry to create one by hand.
+- Disk panel: format, resize, letter and label no longer go through a temporary script run as administrator.
+- Unwanted apps and Defender offline scan no longer report an error when Defender answers the request.
+
+## 2.54
+
+- Removed the old PowerShell maintenance scripts, which no entry used any more: the executable does not contain them and can no longer run them.
+
+## 2.53
+
+- The whole Utilities panel is built into the program: the last 43 entries no longer use PowerShell scripts.
+- These entries also ask for administrator authorisation only once per session.
+- Downloaded scanners and winget run only if the digital signature is the vendor's.
+
+## 2.10
+
+- Performance and Restore without scripts (13 entries). Reversible entries show whether they are applied and are restored from the same row.
+- Built-in operations that run as administrator look for Windows programs in System32, not next to Specola.
+
+## 1.97
+
+- Utilities panel: removed the "Native" labels.
+
+## 1.96
+
+- The installed version now goes to Program Files (`C:\Program Files\Specola`): program files can only be changed with administrator rights. The old per-user copy is removed by the installer; data, backups and settings stay where they are. The portable version does not change.
+
+## 1.86
+
+- The portable version now updates itself: it downloads the new `Specola.exe`, checks its hash, replaces its own file and reopens. Users of portable 1.75 or 1.76 must download 1.86 by hand once.
+
+## 1.76
+
+- Utilities panel with the same visual language as the bar; continuous operation timeline; larger check boxes; round icon no longer jagged.
+
+## 1.75
+
+- More reliable automatic update: after the silent install Specola reopens the newest installed copy and logs the steps in `update.log`.
+- The autostart entry is realigned at every launch to the running copy.
+
+## 1.65
+
+- Administrator authorisation only once per session: a helper with elevated rights listens only on 127.0.0.1, answers only to Specola with a random secret token, runs only a closed list of built-in operations and closes when Specola ends. A Revoke button is shown at the top.
+
+## 1.55
+
+- Utilities panel redesigned: tabs with glyphs, contextual icons and an operation timeline instead of a terminal log.
+- The program is called Specola in all texts.
+
+## 1.45
+
+- Native Diagnostics and Security: DISM, SFC, NTFS online check, battery health report, Defender quick and full scans.
+
+## 1.35
+
+- Round handle of 48 real pixels; removed the square edge line Windows 11 drew around it.
+
+## 1.34
+
+- The program is called Specola (title, menu, `Specola-setup.exe`, `Specola.exe`, public repository). The data folder `%LOCALAPPDATA%\Specula` keeps its name so backups and settings are not lost.
+
+## 1.33
+
+- Automatic update: at startup and then periodically Specola checks the latest public release; the menu offers "Update to ...". The installer is downloaded, its SHA-256 checked (no match, no install), run silently and the app reopens.
+
+## 1.23
+
+- New program, installer and shortcut icon with the two-colour S monogram.
+
+## 1.22
+
+- Native full Hardening: read-only audit, explicit network isolation, "restore all originals".
+- Native full Cleanup: temporary files and caches, Windows Update cache, browser caches (cache only, never passwords, cookies or history), WinSxS and event logs.
+
+## 1.12
+
+- Windows app removal rewritten with the WinRT APIs: no more PowerShell.
+- Native Debloat (telemetry, ads and suggested apps, Bing search in Start, uninstall OneDrive), with the original state saved before every change.
+
+## 1.02
+
+- Network map: with many devices the status line no longer covers the labels of the last row.
+
+## 1.01
+
+- Collapsed icon: no more square around the circle.
+
+## 1.00
+
+- Debloat: native app selector with search, bloatware and game flags, and removal for all users.
+
+## 0.98
+
+- Native Hardening (advertising ID, tailored experiences, telemetry, cloud clipboard) with backup and restore.
+
+## 0.94
+
+- Round handle with a choice of position on any screen edge; partitions shown immediately at startup; new network backbone map; new **App panel** and **Utilities panel**.
+
+## 0.84
+
+- Clearer handle; Wi-Fi name, signal and DNS servers; disks drawn with their partitions to scale; disk panel with partition map, table, file treemap and actions per partition.
+
+## 0.74
+
+- Frosted-glass panel with stronger raised edges.
+
+## 0.73
+
+- New icon: the S monogram.
+
+## 0.72
+
+- Better device recognition in the network map; separate glyphs for smartphones and tablets.
+
+## 0.62
+
+- The program is renamed (from "Barra di sistema").
+
+## 0.61
+
+- Handle when the bar is closed, glass effect, automatic/light/dark theme, Italian or English, device details in the network map, automatic releases.
+
+## 0.5
+
+- First native version (Tauri, Rust and WebView2).
+- RAM, disks, network traffic wave, IP address.
+- Click RAM to free memory; click IP for the network map with animated data flows.
+- Reserved space at the top, auto-hide at the edge, tray icon, start with Windows.
