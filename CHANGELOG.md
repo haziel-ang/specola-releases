@@ -2,6 +2,15 @@
 
 Versions start at 0.5. A change that adds features is worth +0.1; a change that is only visual, stylistic or a rename is worth +0.01.
 
+## 5.11
+
+- **Two panels, Norton Commander style**, in the file explorer: two lists side by side, F2 to F8 keys (rename, view, open, copy, move, new folder, delete), folder comparison and swap.
+- **Drag and drop** several files and folders onto a folder, the other panel, the path or a drive, also from Windows Explorer into Specola: on release you choose "Copy" or "Move".
+- **Built-in viewer**: images, video, audio, PDF, text and Markdown open inside Specola with a double click or Enter, and can be browsed with the arrows. Shift+double click, or "Open with app", hands them to Windows.
+- **Network drives**: mapped NAS shares and other mounted drives appear in the Disks section and in the file explorer.
+- **Shift selection** also on checkboxes and with Shift+arrows.
+- **Photos**: cleaning can keep the colour profile, and shot data (exposure, aperture, ISO, focal length, lens) is shown.
+
 ## 5.01
 
 - **More accurate network scanner**: on busy networks the port check is no longer silently cut short (if time runs out, it says so), and each open port shows what its service says about itself (for example the SSH or web server version).

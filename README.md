@@ -4,7 +4,7 @@
 
 The name comes from the Latin *specula*, the watchtower: from there you keep an eye on everything around you.
 
-Current version: **5.01**. [Changelog](CHANGELOG.md)
+Current version: **5.11**. [Changelog](CHANGELOG.md)
 
 This repository distributes the Specola executables and serves its automatic updates. The source code is not published here.
 
@@ -94,11 +94,15 @@ Opens from the folder icon next to each disk on the bar, from the Disk panel, an
 
 - Folder tree with Libraries, drives and network; clickable path; filter by name and extension, also in subfolders; sort by name, date, size or type; hidden files on request.
 - Built-in preview of images, PDF, video, audio and text, with a resizable preview pane. Which video and audio formats play depends on WebView2.
+- **Built-in viewer**: double click or Enter opens images, video, audio, PDF, text and Markdown inside Specola; arrows move to the next file. Shift+double click hands the file to Windows. Office documents and other formats open with their usual program.
+- **Two panels**, Norton Commander style, with F2 to F8 keys and folder comparison.
+- Mapped network drives (NAS) and other mounted drives are listed next to the physical disks.
 - Cloud-only files are downloaded only if you ask.
 
 **Act on files**
 
 - New folder, rename, copy, move, delete, from the buttons, the right-click menu or the keyboard (F2, Del, Ctrl+C/X/V, Ctrl+Shift+N). Ctrl and Shift select several files.
+- **Drag and drop** files and folders onto folders, drives or the other panel, also from Windows Explorer into Specola, then choose Copy or Move. Dragging out of Specola is not supported.
 - **Batch rename** with preview: find and replace, prefix and suffix, numbering, new extension.
 - Delete goes to the Recycle Bin. Permanent deletion happens only after a Windows confirmation.
 - **Nothing is overwritten**: copies and extractions get " (2)". Links and junctions are not followed. Windows, program folders, drive roots and Specola's own data are protected.
