@@ -4,7 +4,7 @@
 
 The name comes from the Latin *specula*, the watchtower: from there you keep an eye on everything around you.
 
-Current version: **0.8 beta build 7.0**. [Changelog](CHANGELOG.md)
+Current version: **0.8 beta build 7.3**. [Changelog](CHANGELOG.md)
 
 This repository distributes the Specola executables and serves its automatic updates. The source code is not published here.
 
@@ -96,6 +96,8 @@ Opens from the folder icon next to each disk on the bar, from the Disk panel, an
 - Built-in preview of images, PDF, video, audio and text, with a resizable preview pane. Which video and audio formats play depends on WebView2.
 - **Built-in viewer**: double click or Enter opens images, video, audio, PDF, text and Markdown inside Specola; arrows move to the next file. Shift+double click hands the file to Windows. Office documents and other formats open with their usual program.
 - **Two panels**, Norton Commander style, with F2 to F8 keys and folder comparison.
+- **Servers over SSH (SFTP)**: connect to your own server and copy files both ways between the two panels. The server fingerprint is confirmed the first time; passwords are never saved. The same servers open a tabbed **SSH terminal**.
+- **Snippets**: the commands and texts you use often, to copy or send to the terminal. Stored as plain text on your PC, or in a file in a folder you choose, to share them between PCs.
 - Mapped network drives (NAS) and other mounted drives are listed next to the physical disks.
 - Cloud-only files are downloaded only if you ask.
 
@@ -199,6 +201,7 @@ Specola has **no telemetry and requires no account**. Your data stays on the PC.
 | Scanners, apps, drivers, Maigret, only when you ask | Their vendors, Windows Update or winget |
 | Remote images in an email, only if you ask | The servers in that message |
 | GPS map link, only if you click it | openstreetmap.org, which receives the coordinates of the photo |
+| Servers over SSH, only when you connect | The server you typed; the files you choose to copy go to or come from it, and what you type in the terminal goes to it. Name, address, user and key path are kept on the PC; passwords and passphrases are not |
 | DNS change | From then on your PC uses the DNS service you chose |
 
 Some local databases are **not encrypted** and are readable by anyone using the same Windows account: the device table (`rete.db`), the OSINT archive (`archivio.db`, which can contain third-party data) and the mail search index. They live in `%LOCALAPPDATA%\Specula`, can be cleared from inside the app, and may remain after uninstalling.

@@ -2,6 +2,17 @@
 
 The version is **0.8 beta**: every change adds 0.1 to the build. Numbering was redone with build 7.0; earlier entries carry their new number.
 
+## 0.8 beta build 7.3
+
+- **Servers over SSH (SFTP)** in the file explorer: the “Server” button saves your servers (name, address, port, user, key) and opens them in one of the two panels. Copy both ways with F5 or by dragging; nothing is overwritten and dates are kept.
+- **Sign in** with Tailscale SSH, a key (also passphrase-protected) or a password. Passwords and passphrases are never saved.
+- **Server fingerprint**: confirmed on the first connection; if it changes, Specola does not connect.
+- In this first version you can only browse and copy on the server: no opening, renaming or deleting.
+- **SSH terminal** inside Specola: “Terminal” on a saved server opens its shell, with colours, tabs, copy and paste. Same sign-in and fingerprint as for files.
+- Sessions stay open when you close the file explorer, for as long as Specola is running.
+- **Snippets**: a small store for the commands and texts you use often, with search; the most used come first. Copy them from the file explorer, insert or run them in the terminal. It starts with common commands for a Linux server and two for Windows, to edit or remove.
+- The store can live in a file inside a folder you choose (a NAS, a synced folder), so all your PCs share the same list. If the folder is unreachable, the last copy stays readable.
+
 ## 0.8 beta build 7.0
 
 - **New numbering**: Specola is at version **0.8 beta**, and every change adds 0.1 to the build. 5.11 corresponds to build 6.9, this is 7.0. Earlier versions will offer this as “5.1.2”: it is a one-time step.
