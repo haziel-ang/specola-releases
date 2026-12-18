@@ -2,6 +2,18 @@
 
 The version is **0.8 beta**: every change adds 0.1 to the build. Numbering was redone with build 7.0; earlier entries carry their new number.
 
+## 0.8 beta build 7.6
+
+- **Network: more complete device list**. Phones and other Wi-Fi devices that did not answer name requests are now also looked up with a direct ARP request, so they show up even when idle.
+
+## 0.8 beta build 7.5
+
+- **Clipped bottom edge**. The bar and panels now scale down when space is limited to keep the details below IP and RAM and the version number visible.
+
+## 0.8 beta build 7.4
+
+- **Dual monitors**. Fixed the bar’s position when opening it from the right edge on displays with different scaling settings. Panels resize to fit when a display is connected or disconnected.
+
 ## 0.8 beta build 7.3
 
 - **Servers over SSH (SFTP)** in the file explorer: the “Server” button saves your servers (name, address, port, user, key) and opens them in one of the two panels. Copy both ways with F5 or by dragging; nothing is overwritten and dates are kept.
