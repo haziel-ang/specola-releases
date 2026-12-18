@@ -136,7 +136,7 @@ La versione è **0.8 beta**: ogni modifica aumenta la build di 0.1. La numerazio
 
 ## 0.8 beta build 5.5
 
-- **Modalità provvisoria**: se Windows è avviato in modalità provvisoria, le voci che dipendono da Defender, Windows Update, Store, Windows Installer o dall'ora di rete (e tutta la scheda «Installa app») si disattivano con l'etichetta «Non in mod. provvisoria», invece di fallire. Senza rete si disattivano anche Safety Scanner, AdwCleaner e DISM, che devono scaricare. Con questo è passato tutto di Revive.
+- **Modalità provvisoria**: se Windows è avviato in modalità provvisoria, le voci che dipendono da Defender, Windows Update, Store, Windows Installer o dall'ora di rete (e tutta la scheda «Installa app») si disattivano con l'etichetta «Non in mod. provvisoria», invece di fallire. Senza rete si disattivano anche Safety Scanner, AdwCleaner e DISM, che devono scaricare..
 
 ## 0.8 beta build 5.4
 
@@ -307,9 +307,8 @@ La versione è **0.8 beta**: ogni modifica aumenta la build di 0.1. La numerazio
 
 ## 0.8 beta build 2.3
 
-- Hardening completo in modo nativo: audit di sola lettura (valori di privacy, firewall su tutti i profili, profili di rete, isolamento, Defender dedotto dal registro, BitLocker, UAC, SmartScreen, servizio Windows Update), isolamento di rete esplicito con regola di blocco in uscita su tutti i profili (si crea solo se il firewall e' attivo; riconosce e toglie anche la regola della versione script di Revive) e "ripristina tutti gli originali" che rimette a posto ogni voce con backup, Hardening e Debloat. L'audit di BitLocker richiede l'amministratore: senza, la riga risulta non disponibile.
+- Hardening completo in modo nativo: audit di sola lettura (valori di privacy, firewall su tutti i profili, profili di rete, isolamento, Defender dedotto dal registro, BitLocker, UAC, SmartScreen, servizio Windows Update), isolamento di rete esplicito con regola di blocco in uscita su tutti i profili (si crea solo se il firewall e' attivo; riconosce) e "ripristina tutti gli originali" che rimette a posto ogni voce con backup, Hardening e Debloat. L'audit di BitLocker richiede l'amministratore: senza, la riga risulta non disponibile.
 - Pulizia completa in modo nativo, con una sola autorizzazione di amministratore per esecuzione e output in tempo reale: file temporanei e cache (temp di tutti i profili, WER, minidump, log CBS, cache font, shader, miniature, Ottimizzazione recapito, cestino, cache DNS), cache di Windows Update, cache dei browser (Chrome, Edge, Brave, Opera, Firefox: solo cache, mai password, cookie o cronologia; se il browser e' aperto lo salta), archivio componenti WinSxS (DISM) e registri eventi. Si svuota solo il contenuto delle cartelle di cache.
-- Restano come script Revive le schede Diagnosi, Sicurezza, Riparazione, Prestazioni, Driver, Backup, Installa app, Strumenti tecnici e Ripristina.
 
 ## 0.8 beta build 2.2
 
@@ -328,13 +327,12 @@ La versione è **0.8 beta**: ogni modifica aumenta la build di 0.1. La numerazio
 
 ## 0.8 beta build 1.9
 
-- Debloat, selettore nativo delle app (due voci, +0.01 ciascuna: app preinstallate note e app Xbox e giochi): elenco delle app di Windows installate con ricerca, segnalazione di bloatware e giochi (dalle liste `bloatware.txt` e `games.txt` di Revive), caselle da spuntare e rimozione di quelle scelte per tutti gli utenti con una sola autorizzazione di amministratore. Prima si chiede conferma con l'elenco.
-- La rimozione usa ancora il modulo `33_RimuoviApp.ps1`: la gestione dei pacchetti Appx senza PowerShell richiede le API WinRT e non e' stata riscritta. Restano come script Revive Telemetria, Pubblicita', Ricerca Bing e OneDrive.
+- Debloat, selettore nativo delle app (due voci, +0.01 ciascuna: app preinstallate note e app Xbox e giochi): elenco delle app di Windows installate con ricerca, segnalazione di bloatware e giochi, caselle da spuntare e rimozione di quelle scelte per tutti gli utenti con una sola autorizzazione di amministratore. Prima si chiede conferma con l'elenco.
+- La rimozione usa ancora il modulo `33_RimuoviApp.ps1`: la gestione dei pacchetti Appx senza PowerShell richiede le API WinRT e non e' stata riscritta. Restano come script Telemetria, Pubblicita', Ricerca Bing e OneDrive.
 
 ## 0.8 beta build 1.8
 
 - Hardening nativo (quattro voci, +0.01 ciascuna): pubblicita', esperienze personalizzate, telemetria, appunti cloud. Il pannello mostra se ogni impostazione e' applicata, salva il valore originale in `%LOCALAPPDATA%\Specula\hardening` prima di scrivere e permette di ripristinarlo con verifica. La telemetria gia' a 0 non viene mai alzata. Per la voce in HKLM Specula si rilancia con la richiesta di amministratore solo se serve. Nessuno script PowerShell per queste voci.
-- Restano come script Revive: audit completo, isolamento di rete e ripristino degli script.
 
 ## 0.8 beta build 1.7
 
