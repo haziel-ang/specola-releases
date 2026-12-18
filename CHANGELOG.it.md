@@ -2,6 +2,12 @@
 
 La versione è **0.8 beta**: ogni modifica aumenta la build di 0.1. La numerazione è stata rifatta con la build 7.0; le voci precedenti hanno il nuovo numero.
 
+## 0.8 beta build 7.7
+
+- **Rete: provider Internet**. Il nodo Internet della mappa mostra il provider che fornisce la connessione (per esempio TIM o Vodafone), con un glifo del marchio, il numero AS e l'IP pubblico nel suggerimento. Per saperlo il programma chiede il proprio IP pubblico a un servizio esterno (ipinfo.io); non invia altro.
+- **Rete: dettagli del dispositivo**. Se il dispositivo li dichiara via UPnP, il dettaglio mostra numero di modello, descrizione e firmware.
+- **Rete: aggiornamento**. Il pulsante «Aggiorna» mostra un'animazione di attesa durante la scansione.
+
 ## 0.8 beta build 7.6
 
 - **Rete: elenco dei dispositivi più completo**. I telefoni e gli altri apparecchi del Wi-Fi che non rispondevano alle richieste di nome ora vengono cercati anche con una richiesta ARP diretta, così compaiono anche quando dormono.
@@ -136,7 +142,7 @@ La versione è **0.8 beta**: ogni modifica aumenta la build di 0.1. La numerazio
 
 ## 0.8 beta build 5.5
 
-- **Modalità provvisoria**: se Windows è avviato in modalità provvisoria, le voci che dipendono da Defender, Windows Update, Store, Windows Installer o dall'ora di rete (e tutta la scheda «Installa app») si disattivano con l'etichetta «Non in mod. provvisoria», invece di fallire. Senza rete si disattivano anche Safety Scanner, AdwCleaner e DISM, che devono scaricare..
+- **Modalità provvisoria**: se Windows è avviato in modalità provvisoria, le voci che dipendono da Defender, Windows Update, Store, Windows Installer o dall'ora di rete (e tutta la scheda «Installa app») si disattivano con l'etichetta «Non in mod. provvisoria», invece di fallire. Senza rete si disattivano anche Safety Scanner, AdwCleaner e DISM, che devono scaricare.
 
 ## 0.8 beta build 5.4
 

@@ -2,6 +2,12 @@
 
 The version is **0.8 beta**: every change adds 0.1 to the build. Numbering was redone with build 7.0; earlier entries carry their new number.
 
+## 0.8 beta build 7.7
+
+- **Network: Internet provider**. The Internet node on the map shows the provider supplying the connection (e.g. TIM or Vodafone) with a brand glyph, plus the AS number and public IP in the tooltip. To find out, the app asks an external service (ipinfo.io) for its own public IP; nothing else is sent.
+- **Network: device details**. When a device declares them over UPnP, its details show model number, description and firmware.
+- **Network: refresh**. The Refresh button shows a wait animation during the scan.
+
 ## 0.8 beta build 7.6
 
 - **Network: more complete device list**. Phones and other Wi-Fi devices that did not answer name requests are now also looked up with a direct ARP request, so they show up even when idle.

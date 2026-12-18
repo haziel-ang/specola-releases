@@ -6,7 +6,7 @@ Specola e' un'utilita' per Windows che resta sempre a portata di mano e mostra a
 
 Il nome viene dal latino *specula*, la torre di guardia: da li' si controlla tutto quello che succede intorno.
 
-Versione corrente: **0.8 beta build 7.6** (numero tecnico 0.8.76: l'ultima parte è la build per dieci). Cronologia in [CHANGELOG.it.md](CHANGELOG.it.md).
+Versione corrente: **0.8 beta build 7.7** (numero tecnico 0.8.77: l'ultima parte è la build per dieci). Cronologia in [CHANGELOG.it.md](CHANGELOG.it.md).
 
 ## Scaricare
 
@@ -40,7 +40,7 @@ Scorciatoie alle applicazioni che si usano piu' spesso. Si copia un collegamento
 
 ### Pannello Utilita'
 
-Le operazioni di supporto, scritte in Rust dentro il programma. Schede: Diagnosi, Sicurezza, Hardening e privacy, Debloat, Pulizia, Riparazione, Prestazioni, Driver, Backup, Installa app, Strumenti tecnici, OSINT, Posta, Ripristina. Si esegue una voce o piu' voci selezionate; prima si chiede conferma. Windows chiede l'autorizzazione di amministratore una volta per sessione. L'output compare in diretta; registri e backup restano in una cartella di Specula in `%LOCALAPPDATA%`. Microsoft Safety Scanner, AdwCleaner, winget e le app da installare si scaricano al momento. La scheda OSINT interroga fonti pubbliche su domini, indirizzi IP e nomi utente, solo quando lo si chiede e senza privilegi di amministratore; le ricerche restano in un archivio sul PC, da cui si rileggono e si completano. Durante ogni operazione una riga mostra che sta lavorando e alla fine si puo' aprire il rapporto. La scheda Posta e' il lettore di archivi MBOX (come quello di Google Takeout): ricerca, etichette di Gmail, allegati e stampa in PDF, senza mai modificare il file; il testo delle email non esce dal PC e i contenuti remoti si caricano solo su richiesta.
+Le operazioni di supporto, scritte in Rust dentro il programma. Schede: Diagnosi, Sicurezza, Hardening e privacy, Debloat, Pulizia, Riparazione, Prestazioni, Driver, Backup, Installa app, Strumenti tecnici, OSINT, Posta, Ripristina. Si esegue una voce o piu' voci selezionate; prima si chiede conferma. Windows chiede l'autorizzazione di amministratore una volta per sessione. L'output compare in diretta; registri e backup restano in una cartella di Specola in `%LOCALAPPDATA%`. Microsoft Safety Scanner, AdwCleaner, winget e le app da installare si scaricano al momento. La scheda OSINT interroga fonti pubbliche su domini, indirizzi IP e nomi utente, solo quando lo si chiede e senza privilegi di amministratore; le ricerche restano in un archivio sul PC, da cui si rileggono e si completano. Durante ogni operazione una riga mostra che sta lavorando e alla fine si puo' aprire il rapporto. La scheda Posta e' il lettore di archivi MBOX (come quello di Google Takeout): ricerca, etichette di Gmail, allegati e stampa in PDF, senza mai modificare il file; il testo delle email non esce dal PC e i contenuti remoti si caricano solo su richiesta.
 
 ### Posizione dell'icona
 
