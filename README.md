@@ -4,7 +4,7 @@
 
 The name comes from the Latin *specula*, the watchtower: from there you keep an eye on everything around you.
 
-Current version: **0.8 beta build 7.7**. [Changelog](CHANGELOG.md) · [Italiano](README.it.md) · [Changelog in italiano](CHANGELOG.it.md)
+Current version: **0.8 beta build 7.8**. [Changelog](CHANGELOG.md) · [Italiano](README.it.md) · [Changelog in italiano](CHANGELOG.it.md)
 
 This repository distributes the Specola executables and serves its automatic updates. The source code is not published here.
 

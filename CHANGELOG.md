@@ -2,6 +2,11 @@
 
 The version is **0.8 beta**: every change adds 0.1 to the build. Numbering was redone with build 7.0; earlier entries carry their new number.
 
+## 0.8 beta build 7.8
+
+- **Utilities: tidier graph and mail reader**. When you close the Utilities panel while the investigation graph or the mail reader is open, they stay alive but hidden: they no longer capture the Esc key in other panels and no longer animate. If they are still working, a dot on the Utilities button says so. When you reopen the panel they are as you left them.
+- **Bar icon without stray pixels**. When the bar closes, the round icon is fully redrawn, so no leftover pixels remain around the button.
+
 ## 0.8 beta build 7.7
 
 - **Network: Internet provider**. The Internet node on the map shows the provider supplying the connection (e.g. TIM or Vodafone) with a brand glyph, plus the AS number and public IP in the tooltip. To find out, the app asks an external service (ipinfo.io) for its own public IP; nothing else is sent.

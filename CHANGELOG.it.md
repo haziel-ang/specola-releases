@@ -2,6 +2,11 @@
 
 La versione è **0.8 beta**: ogni modifica aumenta la build di 0.1. La numerazione è stata rifatta con la build 7.0; le voci precedenti hanno il nuovo numero.
 
+## 0.8 beta build 7.8
+
+- **Utilità: grafo e posta più ordinati**. Chiudendo il pannello Utilità mentre sono aperti il grafo delle indagini o il lettore di posta, restano in vita ma nascosti: non intercettano più il tasto Esc negli altri pannelli e non animano più. Se stanno ancora lavorando, un puntino sul pulsante Utilità lo segnala. Alla riapertura li ritrovi com'erano.
+- **Icona della barra senza pixel sporchi**. Alla chiusura della barra l'icona tonda viene ridisegnata per intero, così non restano pixel residui attorno al pulsante.
+
 ## 0.8 beta build 7.7
 
 - **Rete: provider Internet**. Il nodo Internet della mappa mostra il provider che fornisce la connessione (per esempio TIM o Vodafone), con un glifo del marchio, il numero AS e l'IP pubblico nel suggerimento. Per saperlo il programma chiede il proprio IP pubblico a un servizio esterno (ipinfo.io); non invia altro.
