@@ -2,6 +2,14 @@
 
 La versione è **0.8 beta**: ogni modifica aumenta la build di 0.1. La numerazione è stata rifatta con la build 7.0; le voci precedenti hanno il nuovo numero.
 
+## 0.8 beta build 7.9
+
+- **Terminale dalla barra**. Un nuovo pulsante vicino a App e Utilità apre un terminale con la scelta fra PowerShell di questo PC e un server SSH. Anche il pannello della rete ha il pulsante «Terminale», con l'indirizzo del dispositivo già inserito.
+- **Rete: IP pubblico**. Sotto il nodo Internet della mappa compare l'indirizzo IP pubblico della connessione.
+- **Memoria**. Un clic sul riquadro della RAM libera subito la memoria; l'elenco dei programmi più pesanti passa al tasto destro.
+- **Esplora file**. Il tasto destro su cartelle e dischi dell'albero apre un menu con glifi ed etichette, come quello dei file.
+- **Utilità: finestre più ordinate**. Esc chiude sempre la finestra più in alto del pannello Utilità. Chiudere un grafo che sta ancora cercando, o la posta mentre legge un archivio, chiede conferma; cambiare pannello non interrompe nulla. La barra non si richiude più per sbaglio quando due finestre sono aperte insieme.
+
 ## 0.8 beta build 7.8
 
 - **Utilità: grafo e posta più ordinati**. Chiudendo il pannello Utilità mentre sono aperti il grafo delle indagini o il lettore di posta, restano in vita ma nascosti: non intercettano più il tasto Esc negli altri pannelli e non animano più. Se stanno ancora lavorando, un puntino sul pulsante Utilità lo segnala. Alla riapertura li ritrovi com'erano.

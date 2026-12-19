@@ -2,6 +2,14 @@
 
 The version is **0.8 beta**: every change adds 0.1 to the build. Numbering was redone with build 7.0; earlier entries carry their new number.
 
+## 0.8 beta build 7.9
+
+- **Terminal from the bar**. A new button next to Apps and Utilities opens a terminal, with a choice between PowerShell on this PC and an SSH server. The network panel also has a Terminal button, with the device's address already filled in.
+- **Network: public IP**. The public IP address of the connection now shows under the Internet node on the map.
+- **Memory**. One click on the RAM tile frees memory right away; the list of the heaviest programs moves to the right-click.
+- **File explorer**. Right-clicking a folder or drive in the tree opens a menu with glyphs and labels, like the file menu.
+- **Utilities: tidier windows**. Esc always closes the topmost window of the Utilities panel. Closing a graph that is still searching, or the mail reader while it reads an archive, asks first; switching panels interrupts nothing. The bar no longer closes by mistake when two windows are open together.
+
 ## 0.8 beta build 7.8
 
 - **Utilities: tidier graph and mail reader**. When you close the Utilities panel while the investigation graph or the mail reader is open, they stay alive but hidden: they no longer capture the Esc key in other panels and no longer animate. If they are still working, a dot on the Utilities button says so. When you reopen the panel they are as you left them.

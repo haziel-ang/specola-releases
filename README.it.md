@@ -6,7 +6,7 @@ Specola e' un'utilita' per Windows che resta sempre a portata di mano e mostra a
 
 Il nome viene dal latino *specula*, la torre di guardia: da li' si controlla tutto quello che succede intorno.
 
-Versione corrente: **0.8 beta build 7.8** (numero tecnico 0.8.78: l'ultima parte è la build per dieci). Cronologia in [CHANGELOG.it.md](CHANGELOG.it.md).
+Versione corrente: **0.8 beta build 7.9** (numero tecnico 0.8.79: l'ultima parte è la build per dieci). Cronologia in [CHANGELOG.it.md](CHANGELOG.it.md).
 
 ## Scaricare
 
