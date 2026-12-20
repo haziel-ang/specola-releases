@@ -2,6 +2,11 @@
 
 La versione è **0.8 beta**: ogni modifica aumenta la build di 0.1. La numerazione è stata rifatta con la build 7.0; le voci precedenti hanno il nuovo numero.
 
+## 0.8 beta build 8.0
+
+- **Pannello del router**. Nella mappa della rete, il nodo del router ha un pulsante che apre il pannello di amministrazione del modem in una finestra separata di Specola, senza uscire dal programma. Il programma riconosce il modello dal nome e usa l'indirizzo giusto; la finestra è isolata e può visitare solo quell'indirizzo locale. I modelli diversi dal FRITZ!Box sono ancora da verificare con modem reali.
+- **FRITZ!Box: dispositivi collegati**. Per un FRITZ!Box c'è «Dispositivi FRITZ!Box»: elenco di tutti i dispositivi della rete con indirizzo, stato e indicazione degli IP fissi. L'accesso viene salvato nel Gestore credenziali di Windows e non lascia il computer; «Dimentica l'accesso» lo cancella. Serve l'opzione «Accesso per applicazioni» attiva sul FRITZ!Box.
+
 ## 0.8 beta build 7.9
 
 - **Terminale dalla barra**. Un nuovo pulsante vicino a App e Utilità apre un terminale con la scelta fra PowerShell di questo PC e un server SSH. Anche il pannello della rete ha il pulsante «Terminale», con l'indirizzo del dispositivo già inserito.
@@ -141,7 +146,7 @@ La versione è **0.8 beta**: ogni modifica aumenta la build di 0.1. La numerazio
 - **Schede di Utilità a gruppi**: le 16 pagine in 5 gruppi (Analisi con anche Posta, Protezione, Ottimizza, Manutenzione, Programmi) su due file sempre orizzontali; le pagine del gruppo sono icone, quella aperta una pillola in rilievo arancione con il nome.
 - **Avviso di riavvio** in arancione: etichetta «Richiede il riavvio» sulle voci, riga nella conferma e riquadro a fine lavoro quando un intervento chiede di riavviare il PC.
 - **Loghi dei siti** sui profili trovati nel grafo OSINT (107 siti, da Simple Icons, CC0), nel colore del progetto.
-- **Nome del Wi-Fi** senza il numero che Windows aggiunge ai profili di rete ricreati («Rete 3» diventa «Rete»).
+- **Nome del Wi-Fi** senza il numero che Windows aggiunge ai profili di rete ricreati («xenicom5 3» diventa «xenicom5»).
 
 ## 0.8 beta build 5.7
 
@@ -155,7 +160,7 @@ La versione è **0.8 beta**: ogni modifica aumenta la build di 0.1. La numerazio
 
 ## 0.8 beta build 5.5
 
-- **Modalità provvisoria**: se Windows è avviato in modalità provvisoria, le voci che dipendono da Defender, Windows Update, Store, Windows Installer o dall'ora di rete (e tutta la scheda «Installa app») si disattivano con l'etichetta «Non in mod. provvisoria», invece di fallire. Senza rete si disattivano anche Safety Scanner, AdwCleaner e DISM, che devono scaricare.
+- **Modalità provvisoria**: se Windows è avviato in modalità provvisoria, le voci che dipendono da Defender, Windows Update, Store, Windows Installer o dall'ora di rete (e tutta la scheda «Installa app») si disattivano con l'etichetta «Non in mod. provvisoria», invece di fallire. Senza rete si disattivano anche Safety Scanner, AdwCleaner e DISM, che devono scaricare. Con questo è passato tutto di Revive.
 
 ## 0.8 beta build 5.4
 
@@ -254,7 +259,7 @@ La versione è **0.8 beta**: ogni modifica aumenta la build di 0.1. La numerazio
 
 ## 0.8 beta build 3.8
 
-- Tolti dal programma gli script PowerShell di gli script di supporto, che nessuna voce usava piu': l'eseguibile non li contiene e non puo' piu' eseguirli.
+- Tolti dal programma gli script PowerShell di ProfXeni Revive, che nessuna voce usava piu': l'eseguibile non li contiene e non puo' piu' eseguirli.
 - La finestra di conferma non promette piu' un punto di ripristino: Specola non ne crea.
 
 ## 0.8 beta build 3.7
@@ -319,6 +324,7 @@ La versione è **0.8 beta**: ogni modifica aumenta la build di 0.1. La numerazio
 ## 0.8 beta build 2.5
 
 - Aggiornamento automatico. All'avvio (dopo 6 secondi) e poi ogni 6 ore Specula controlla l'ultima release nel repository pubblico degli installer; se ce n'e' una piu' recente lo scrive accanto alla versione e mette nel menu la voce "Aggiorna a ...". Il menu ha anche "Controlla aggiornamenti" per il controllo a mano. L'aggiornamento scarica l'installer, ne verifica l'impronta SHA-256 pubblicata nelle note della release (se manca o non coincide, non installa), lo esegue in silenzio e riapre Specula. Il download e' ammesso solo dall'indirizzo del repository degli installer.
+- La CI, dopo aver pubblicato la release privata, copia installer ed eseguibile nel repository pubblico (segreto `RELEASES_TOKEN` e variabile `RELEASES_REPO`); se non sono impostati salta il passaggio. I sorgenti restano nel repository privato.
 
 ## 0.8 beta build 2.4
 
@@ -326,8 +332,9 @@ La versione è **0.8 beta**: ogni modifica aumenta la build di 0.1. La numerazio
 
 ## 0.8 beta build 2.3
 
-- Hardening completo in modo nativo: audit di sola lettura (valori di privacy, firewall su tutti i profili, profili di rete, isolamento, Defender dedotto dal registro, BitLocker, UAC, SmartScreen, servizio Windows Update), isolamento di rete esplicito con regola di blocco in uscita su tutti i profili (si crea solo se il firewall e' attivo; riconosce) e "ripristina tutti gli originali" che rimette a posto ogni voce con backup, Hardening e Debloat. L'audit di BitLocker richiede l'amministratore: senza, la riga risulta non disponibile.
+- Hardening completo in modo nativo: audit di sola lettura (valori di privacy, firewall su tutti i profili, profili di rete, isolamento, Defender dedotto dal registro, BitLocker, UAC, SmartScreen, servizio Windows Update), isolamento di rete esplicito con regola di blocco in uscita su tutti i profili (si crea solo se il firewall e' attivo; riconosce e toglie anche la regola della versione script di Revive) e "ripristina tutti gli originali" che rimette a posto ogni voce con backup, Hardening e Debloat. L'audit di BitLocker richiede l'amministratore: senza, la riga risulta non disponibile.
 - Pulizia completa in modo nativo, con una sola autorizzazione di amministratore per esecuzione e output in tempo reale: file temporanei e cache (temp di tutti i profili, WER, minidump, log CBS, cache font, shader, miniature, Ottimizzazione recapito, cestino, cache DNS), cache di Windows Update, cache dei browser (Chrome, Edge, Brave, Opera, Firefox: solo cache, mai password, cookie o cronologia; se il browser e' aperto lo salta), archivio componenti WinSxS (DISM) e registri eventi. Si svuota solo il contenuto delle cartelle di cache.
+- Restano come script Revive le schede Diagnosi, Sicurezza, Riparazione, Prestazioni, Driver, Backup, Installa app, Strumenti tecnici e Ripristina.
 
 ## 0.8 beta build 2.2
 
@@ -346,12 +353,13 @@ La versione è **0.8 beta**: ogni modifica aumenta la build di 0.1. La numerazio
 
 ## 0.8 beta build 1.9
 
-- Debloat, selettore nativo delle app (due voci, +0.01 ciascuna: app preinstallate note e app Xbox e giochi): elenco delle app di Windows installate con ricerca, segnalazione di bloatware e giochi, caselle da spuntare e rimozione di quelle scelte per tutti gli utenti con una sola autorizzazione di amministratore. Prima si chiede conferma con l'elenco.
-- La rimozione usa ancora il modulo `33_RimuoviApp.ps1`: la gestione dei pacchetti Appx senza PowerShell richiede le API WinRT e non e' stata riscritta. Restano come script Telemetria, Pubblicita', Ricerca Bing e OneDrive.
+- Debloat, selettore nativo delle app (due voci, +0.01 ciascuna: app preinstallate note e app Xbox e giochi): elenco delle app di Windows installate con ricerca, segnalazione di bloatware e giochi (dalle liste `bloatware.txt` e `games.txt` di Revive), caselle da spuntare e rimozione di quelle scelte per tutti gli utenti con una sola autorizzazione di amministratore. Prima si chiede conferma con l'elenco.
+- La rimozione usa ancora il modulo `33_RimuoviApp.ps1`: la gestione dei pacchetti Appx senza PowerShell richiede le API WinRT e non e' stata riscritta. Restano come script Revive Telemetria, Pubblicita', Ricerca Bing e OneDrive.
 
 ## 0.8 beta build 1.8
 
 - Hardening nativo (quattro voci, +0.01 ciascuna): pubblicita', esperienze personalizzate, telemetria, appunti cloud. Il pannello mostra se ogni impostazione e' applicata, salva il valore originale in `%LOCALAPPDATA%\Specula\hardening` prima di scrivere e permette di ripristinarlo con verifica. La telemetria gia' a 0 non viene mai alzata. Per la voce in HKLM Specula si rilancia con la richiesta di amministratore solo se serve. Nessuno script PowerShell per queste voci.
+- Restano come script Revive: audit completo, isolamento di rete e ripristino degli script.
 
 ## 0.8 beta build 1.7
 
@@ -359,7 +367,7 @@ La versione è **0.8 beta**: ogni modifica aumenta la build di 0.1. La numerazio
 - Dischi: le partizioni compaiono subito all'avvio grazie a una copia salvata dell'ultima lettura, poi vengono aggiornate.
 - Rete: mappa a dorsale con una barra per riga e un ramo per ogni dispositivo, senza curve incrociate. Nome del Wi-Fi e DNS sono visibili sempre nella sezione IP della barra.
 - Nuovo pannello App: scorciatoie alle applicazioni usate di frequente. Si aggiungono copiando i collegamenti in Esplora file (Ctrl+C) e incollandoli (Ctrl+V o pulsante) o trascinandoli. Mostra l'icona dell'applicazione e non quella del collegamento. Clic destro: apri, mostra, sposta, rimuovi.
-- Nuovo pannello Utilita': i moduli di gli script di supporto (diagnosi, sicurezza, hardening e privacy, debloat, pulizia, riparazione, prestazioni, driver, backup, installazione app, strumenti tecnici, ripristino) incorporati nell'eseguibile. Esecuzione singola o multipla con conferma, una sola richiesta di amministratore per esecuzione, output in diretta e registro salvato.
+- Nuovo pannello Utilita': i moduli di ProfXeni Revive (diagnosi, sicurezza, hardening e privacy, debloat, pulizia, riparazione, prestazioni, driver, backup, installazione app, strumenti tecnici, ripristino) incorporati nell'eseguibile. Esecuzione singola o multipla con conferma, una sola richiesta di amministratore per esecuzione, output in diretta e registro salvato.
 
 ## 0.8 beta build 1.6
 

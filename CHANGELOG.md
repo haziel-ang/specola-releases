@@ -2,6 +2,11 @@
 
 The version is **0.8 beta**: every change adds 0.1 to the build. Numbering was redone with build 7.0; earlier entries carry their new number.
 
+## 0.8 beta build 8.0
+
+- **Router panel**. On the network map, the router node has a button that opens the modem's admin panel in a separate Specola window, without leaving the app. The model is recognised from its name and the right address is used; the window is isolated and can only visit that local address. Models other than FRITZ!Box still need checking against real modems.
+- **FRITZ!Box: connected devices**. For a FRITZ!Box there is "FRITZ!Box devices": a list of every device on the network with address, status and a mark for fixed IPs. The login is saved in the Windows Credential Manager and never leaves the computer; "Forget login" erases it. The "Access for applications" option must be on in the FRITZ!Box.
+
 ## 0.8 beta build 7.9
 
 - **Terminal from the bar**. A new button next to Apps and Utilities opens a terminal, with a choice between PowerShell on this PC and an SSH server. The network panel also has a Terminal button, with the device's address already filled in.
