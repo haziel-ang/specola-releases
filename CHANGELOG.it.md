@@ -2,6 +2,10 @@
 
 La versione è **0.8 beta**: ogni modifica aumenta la build di 0.1. La numerazione è stata rifatta con la build 7.0; le voci precedenti hanno il nuovo numero.
 
+## 0.8 beta build 8.1
+
+- **Pannello del router**. La finestra del router si apre in primo piano, al centro e a fuoco: prima nasceva sotto la barra e non si vedeva.
+
 ## 0.8 beta build 8.0
 
 - **Pannello del router**. Nella mappa della rete, il nodo del router ha un pulsante che apre il pannello di amministrazione del modem in una finestra separata di Specola, senza uscire dal programma. Il programma riconosce il modello dal nome e usa l'indirizzo giusto; la finestra è isolata e può visitare solo quell'indirizzo locale. I modelli diversi dal FRITZ!Box sono ancora da verificare con modem reali.

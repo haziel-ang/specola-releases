@@ -2,6 +2,10 @@
 
 The version is **0.8 beta**: every change adds 0.1 to the build. Numbering was redone with build 7.0; earlier entries carry their new number.
 
+## 0.8 beta build 8.1
+
+- **Router panel**. The router window now opens in front, centred and focused: before, it appeared behind the bar and could not be seen.
+
 ## 0.8 beta build 8.0
 
 - **Router panel**. On the network map, the router node has a button that opens the modem's admin panel in a separate Specola window, without leaving the app. The model is recognised from its name and the right address is used; the window is isolated and can only visit that local address. Models other than FRITZ!Box still need checking against real modems.
