@@ -71,3 +71,7 @@ SOFTWARE.```
 - Network card maker table derived from Wireshark's `manuf` file (IEEE public registry).
 - [Maigret](https://github.com/soxoj/maigret) (MIT) is downloaded on demand, not bundled.
 - Built with [Tauri](https://tauri.app) and open-source Rust crates, under their own licences.
+
+## portable-pty (MIT)
+
+The local terminal (PowerShell) uses [portable-pty](https://github.com/wezterm/wezterm/tree/main/pty), distributed under the MIT License.

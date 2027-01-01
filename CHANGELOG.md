@@ -2,6 +2,17 @@
 
 The version is **0.8 beta**: every change adds 0.1 to the build. Numbering was redone with build 7.0; earlier entries carry their new number.
 
+## 0.8 beta build 8.3
+
+- **OSINT: Wayback Machine history**. New check for domains: first and last copy of the home page, months archived per year, recorded responses and a link to the last valid copy. Also available as a graph query.
+- **OSINT: verified subdomains**. Names found in public certificates are checked against the PC's DNS and marked "resolves" or "no address". If the domain answers for any name, it says so and marks nothing.
+- **OSINT: Maigret 0.6.8**. Username search moves to the new version (over 31,000 sites).
+- **OSINT: confidence levels**. Every profile found shows whether the evidence is strong, medium or weak, in order, also in the graph. The level says how much the check proves the page exists, not that it is the right person.
+
+## 0.8 beta build 8.2
+
+- **Router panel**. Specola now opens the router window asynchronously to prevent the app from freezing on a blank page during loading.
+
 ## 0.8 beta build 8.1
 
 - **Router panel**. The router window now opens in front, centred and focused: before, it appeared behind the bar and could not be seen.

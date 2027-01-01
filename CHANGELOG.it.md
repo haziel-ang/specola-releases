@@ -2,6 +2,17 @@
 
 La versione è **0.8 beta**: ogni modifica aumenta la build di 0.1. La numerazione è stata rifatta con la build 7.0; le voci precedenti hanno il nuovo numero.
 
+## 0.8 beta build 8.3
+
+- **OSINT: cronologia nella Wayback Machine**. Nuovo controllo per i domini: prima e ultima copia della pagina principale, mesi archiviati per anno, risposte registrate e il collegamento all'ultima copia valida. Disponibile anche come interrogazione nel grafo.
+- **OSINT: sottodomini verificati**. I nomi trovati nei certificati pubblici vengono controllati con il DNS del PC e segnati «risponde» o «non risponde». Se il dominio risponde a qualunque nome lo dice, senza marcare nulla.
+- **OSINT: Maigret 0.6.8**. La ricerca dei nomi utente passa alla nuova versione (oltre 31.000 siti).
+- **OSINT: livelli di confidenza**. Ogni profilo trovato mostra se le prove sono forti, medie o deboli, in ordine, anche nel grafo. Il livello dice quanto il controllo dimostra che la pagina esiste, non che sia la persona giusta.
+
+## 0.8 beta build 8.2
+
+- **Pannello del router**. La finestra si apre su un thread separato per evitare che Specola si blocchi su una pagina bianca durante il caricamento.
+
 ## 0.8 beta build 8.1
 
 - **Pannello del router**. La finestra del router si apre in primo piano, al centro e a fuoco: prima nasceva sotto la barra e non si vedeva.
