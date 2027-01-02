@@ -2,6 +2,13 @@
 
 The version is **0.8 beta**: every change adds 0.1 to the build. Numbering was redone with build 7.0; earlier entries carry their new number.
 
+## 0.8 beta build 8.4
+
+- **File explorer: devices that share folders**. The "Network" tree lists PCs, NAS units and printers that share folders right away, by their network name. A device that has answered is remembered even if its address changes.
+- **File explorer: whole PC disks**. A PC's list also shows `C$`, `D$` and the like: they only open with that PC's administrator login, asked by Windows.
+- **Network: names from the router**. Every "Refresh" re-reads device names from the FRITZ!Box, if its login is saved in Specola.
+- **Network: provider marks**. The Internet node shows the TIM wordmark and the mark of 13 more providers; the rest keep their initials.
+
 ## 0.8 beta build 8.3
 
 - **OSINT: Wayback Machine history**. New check for domains: first and last copy of the home page, months archived per year, recorded responses and a link to the last valid copy. Also available as a graph query.

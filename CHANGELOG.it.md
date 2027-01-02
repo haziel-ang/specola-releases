@@ -2,6 +2,13 @@
 
 La versione è **0.8 beta**: ogni modifica aumenta la build di 0.1. La numerazione è stata rifatta con la build 7.0; le voci precedenti hanno il nuovo numero.
 
+## 0.8 beta build 8.4
+
+- **Esplora file: dispositivi che condividono cartelle**. L'albero «Rete» elenca subito i PC, i NAS e le stampanti che condividono cartelle, col nome dato in rete. Chi ha già risposto si ricorda anche se cambia indirizzo.
+- **Esplora file: dischi interi dei PC**. Nell'elenco di un PC compaiono anche `C$`, `D$` e simili: si aprono solo con le credenziali di amministratore di quel PC, chieste da Windows.
+- **Rete: nomi dal router**. A ogni «Aggiorna» i nomi dei dispositivi sono riletti dalla FRITZ!Box, se l'accesso è salvato in Specola.
+- **Rete: marchi dei provider**. Il nodo Internet mostra la scritta di TIM e il marchio di altri 13 provider; gli altri restano con le iniziali.
+
 ## 0.8 beta build 8.3
 
 - **OSINT: cronologia nella Wayback Machine**. Nuovo controllo per i domini: prima e ultima copia della pagina principale, mesi archiviati per anno, risposte registrate e il collegamento all'ultima copia valida. Disponibile anche come interrogazione nel grafo.
